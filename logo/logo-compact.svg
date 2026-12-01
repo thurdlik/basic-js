@@ -1,23 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180" role="img" aria-label="ЛИБРО">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" width="640" height="170" role="img" aria-label="ЛИБРО">
   <title>ЛИБРО</title>
-  <g transform="translate(14 0)">
-    <path d="M86 26 C66 12 36 10 10 18 V138 C36 130 66 132 86 146 Z" fill="#2B4C9B"/>
-    <path d="M94 26 C114 12 144 10 170 18 V138 C144 130 114 132 94 146 Z" fill="#F2643A"/>
-    <g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85" fill="none">
-      <path d="M26 48 C44 44 60 45 72 50"/><path d="M26 70 C44 66 60 67 72 72"/><path d="M26 92 C44 88 60 89 72 94"/>
-      <path d="M108 50 C120 45 136 44 154 48"/><path d="M108 72 C120 67 136 66 154 70"/><path d="M108 94 C120 89 136 88 154 92"/>
+  <g transform="translate(8 0)">
+    <g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M90 40 Q60 28 20 34 V140 Q60 134 90 146 V40" stroke="#1F2430"/>
+      <path d="M90 40 Q120 28 160 34 V140 Q120 134 90 146" stroke="#9C4A2F"/>
     </g>
-    <path d="M132 15 V46 L140 39 L148 46 V12" fill="#FFC94A"/>
   </g>
-  <g fill="none" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -4)">
-    <g stroke="#2B4C9B">
-      <path d="M214 130 Q226 128 229 108 L238 40 H268 V130"/>
-      <path d="M294 40 V130 L350 40 V130"/>
+  <defs><clipPath id="cap"><rect x="0" y="35.5" width="640" height="99"/></clipPath></defs>
+  <g fill="none" stroke-width="9" stroke-linecap="square" stroke-linejoin="round" clip-path="url(#cap)">
+    <g stroke="#1F2430">
+      <path d="M210.1 137 L236 40 H266 V130"/>
+      <path d="M292 40 V130 L346 40 V130"/>
     </g>
-    <g stroke="#F2643A">
-      <path d="M432 40 H380 V130 H408 A26 22.5 0 0 0 408 85 H380"/>
-      <path d="M462 130 V40 H490 A26 23 0 0 1 490 86 H462"/>
-      <ellipse cx="578" cy="85" rx="31" ry="45"/>
+    <g stroke="#9C4A2F">
+      <path d="M428 40 H380 V130 H406 A24 22.5 0 0 0 406 85 H380"/>
+      <path d="M460 130 V40 H486 A24 23 0 0 1 486 86 H460"/>
+      <ellipse cx="574" cy="85" rx="30" ry="45"/>
     </g>
   </g>
 </svg>

@@ -1,48 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-labelledby="t d">
   <title id="t">ЛИБРО</title>
-  <desc id="d">Логотип: ЛИ — лицей, БРО — брат, вместе ЛИБРО — книга.</desc>
-  <defs>
-    <style>
-      .li  { stroke: #2B4C9B; }
-      .bro { stroke: #F2643A; }
-      .w   { fill: none; stroke-width: 15; stroke-linecap: round; stroke-linejoin: round; }
-      .cap { font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif; font-size: 17px; font-weight: 600; letter-spacing: 1.5px; }
-    </style>
-  </defs>
-
-  <!-- Значок: открытая книга. Левая страница — «ли» (лицей), правая — «бро» (брат) -->
-  <g transform="translate(14 28)">
-    <path d="M86 26 C66 12 36 10 10 18 V138 C36 130 66 132 86 146 Z" fill="#2B4C9B"/>
-    <path d="M94 26 C114 12 144 10 170 18 V138 C144 130 114 132 94 146 Z" fill="#F2643A"/>
-    <g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85" fill="none">
-      <path d="M26 48 C44 44 60 45 72 50"/>
-      <path d="M26 70 C44 66 60 67 72 72"/>
-      <path d="M26 92 C44 88 60 89 72 94"/>
-      <path d="M108 50 C120 45 136 44 154 48"/>
-      <path d="M108 72 C120 67 136 66 154 70"/>
-      <path d="M108 94 C120 89 136 88 154 92"/>
+  <desc id="d">ЛИ — лицей, БРО — брат, вместе ЛИБРО — книга.</desc>
+  <g transform="translate(8 0)">
+    <g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M90 40 Q60 28 20 34 V140 Q60 134 90 146 V40" stroke="#1F2430"/>
+      <path d="M90 40 Q120 28 160 34 V140 Q120 134 90 146" stroke="#9C4A2F"/>
     </g>
-    <!-- закладка-ленточка -->
-    <path d="M132 15 V46 L140 39 L148 46 V12" fill="#FFC94A"/>
   </g>
-
-  <!-- Надпись ЛИБРО (буквы нарисованы штрихами, шрифт не нужен) -->
-  <g class="w li">
-    <path d="M214 130 Q226 128 229 108 L238 40 H268 V130"/>
-    <path d="M294 40 V130 L350 40 V130"/>
+  <defs><clipPath id="cap"><rect x="0" y="35.5" width="640" height="99"/></clipPath></defs>
+  <g fill="none" stroke-width="9" stroke-linecap="square" stroke-linejoin="round" clip-path="url(#cap)">
+    <g stroke="#1F2430">
+      <path d="M210.1 137 L236 40 H266 V130"/>
+      <path d="M292 40 V130 L346 40 V130"/>
+    </g>
+    <g stroke="#9C4A2F">
+      <path d="M428 40 H380 V130 H406 A24 22.5 0 0 0 406 85 H380"/>
+      <path d="M460 130 V40 H486 A24 23 0 0 1 486 86 H460"/>
+      <ellipse cx="574" cy="85" rx="30" ry="45"/>
+    </g>
   </g>
-  <g class="w bro">
-    <path d="M432 40 H380 V130 H408 A26 22.5 0 0 0 408 85 H380"/>
-    <path d="M462 130 V40 H490 A26 23 0 0 1 490 86 H462"/>
-    <ellipse cx="578" cy="85" rx="31" ry="45"/>
+  <!-- размерные линии: ли = лицей, бро = брат, либро = книга -->
+  <g fill="none" stroke="#8A8F99" stroke-width="1.25">
+    <path d="M208 152 V164 M350 152 V164 M208 158 H350"/>
+    <path d="M376 152 V164 M608 152 V164 M376 158 H608"/>
+    <path d="M208 196 V208 M608 196 V208 M208 202 H608"/>
   </g>
-
-  <!-- Расшифровка игры слов -->
-  <text class="cap" x="282" y="168" text-anchor="middle" fill="#2B4C9B">лицей</text>
-  <text class="cap" x="368" y="168" text-anchor="middle" fill="#8A8F9C">+</text>
-  <text class="cap" x="494" y="168" text-anchor="middle" fill="#F2643A">брат</text>
-
-  <path d="M214 184 V192 H608 V184" fill="none" stroke="#C9CDD6" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M411 192 V200" stroke="#C9CDD6" stroke-width="2"/>
-  <text class="cap" x="411" y="224" text-anchor="middle" fill="#1E2433">= книга <tspan fill="#8A8F9C" font-style="italic" font-weight="400">(исп. libro)</tspan></text>
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="3" text-anchor="middle">
+    <text x="279" y="182" fill="#1F2430">ЛИЦЕЙ</text>
+    <text x="492" y="182" fill="#9C4A2F">БРАТ</text>
+    <text x="408" y="228" fill="#8A8F99">КНИГА · LIBRO</text>
+  </g>
 </svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-labelledby="t d">
+  <title id="t">ЛИБРО</title>
+  <desc id="d">ЛИ — лицей, БРО — брат, вместе ЛИБРО — книга.</desc>
+  <g transform="translate(8 0)">
+    <g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M90 40 Q60 28 20 34 V140 Q60 134 90 146 V40" stroke="#ECEAE5"/>
+      <path d="M90 40 Q120 28 160 34 V140 Q120 134 90 146" stroke="#D98A66"/>
+    </g>
+  </g>
+  <defs><clipPath id="cap"><rect x="0" y="35.5" width="640" height="99"/></clipPath></defs>
+  <g fill="none" stroke-width="9" stroke-linecap="square" stroke-linejoin="round" clip-path="url(#cap)">
+    <g stroke="#ECEAE5">
+      <path d="M210.1 137 L236 40 H266 V130"/>
+      <path d="M292 40 V130 L346 40 V130"/>
+    </g>
+    <g stroke="#D98A66">
+      <path d="M428 40 H380 V130 H406 A24 22.5 0 0 0 406 85 H380"/>
+      <path d="M460 130 V40 H486 A24 23 0 0 1 486 86 H460"/>
+      <ellipse cx="574" cy="85" rx="30" ry="45"/>
+    </g>
+  </g>
+  <!-- размерные линии: ли = лицей, бро = брат, либро = книга -->
+  <g fill="none" stroke="#8F95A0" stroke-width="1.25">
+    <path d="M208 152 V164 M350 152 V164 M208 158 H350"/>
+    <path d="M376 152 V164 M608 152 V164 M376 158 H608"/>
+    <path d="M208 196 V208 M608 196 V208 M208 202 H608"/>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="3" text-anchor="middle">
+    <text x="279" y="182" fill="#ECEAE5">ЛИЦЕЙ</text>
+    <text x="492" y="182" fill="#D98A66">БРАТ</text>
+    <text x="408" y="228" fill="#8F95A0">КНИГА · LIBRO</text>
+  </g>
+</svg>
