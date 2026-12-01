@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ЛИБРО">
+  <title>ЛИБРО</title>
+  <!-- Академическая шапочка (лицей), у которой верх — раскрытая книга из двух половин (бро), кисточка — закладка -->
+  <g transform="translate(0 16)">
+  <g fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 86 V120 Q100 138 138 120 V86" stroke="#1F2430"/>
+    <path d="M100 44 Q62 50 26 72 Q62 84 100 102 Z" stroke="#1F2430"/>
+    <path d="M100 44 Q138 50 174 72 Q138 84 100 102" stroke="#9C4A2F"/>
+    <path d="M100 73 Q138 74 156 82 V120" stroke="#9C4A2F" stroke-width="4"/>
+  </g>
+  <path d="M149 118 V142 L156 135 L163 142 V118 Z" fill="#9C4A2F"/>
+  <circle cx="100" cy="73" r="5" fill="#9C4A2F"/>
+  </g>
+</svg>
