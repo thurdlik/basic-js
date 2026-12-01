@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="ЛИБРО">
+  <title>ЛИБРО</title>
+  <defs><clipPath id="cap"><rect x="0" y="34.5" width="640" height="101"/></clipPath></defs>
+  <rect width="1024" height="1024" fill="#F7F6F3"/>
+  <!-- книга -->
+  <g transform="translate(224 120) scale(3.2)" fill="none" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M90 40 Q60 28 20 34 V140 Q60 134 90 146 V40" stroke="#1F2430"/>
+    <path d="M90 40 Q120 28 160 34 V140 Q120 134 90 146" stroke="#9C4A2F"/>
+  </g>
+  <!-- ЛИБРО -->
+  <g transform="translate(40.5 610) scale(1.15)">
+    <g fill="none" stroke-width="11" stroke-linecap="square" stroke-linejoin="round" clip-path="url(#cap)">
+      <g stroke="#1F2430">
+        <path d="M209.5 139 L236 40 H266 V130"/>
+        <path d="M292 40 V130 L346 40 V130"/>
+      </g>
+      <g stroke="#9C4A2F">
+        <path d="M428 40 H380 V130 H406 A24 22.5 0 0 0 406 85 H380"/>
+        <path d="M460 130 V40 H486 A24 23 0 0 1 486 86 H460"/>
+        <ellipse cx="574" cy="85" rx="30" ry="45"/>
+      </g>
+    </g>
+  </g>
+</svg>
